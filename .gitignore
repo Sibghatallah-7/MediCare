@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+/config/database.local.php
+
+/uploads/*
+!/uploads/.htaccess
+!/uploads/profiles/
+/uploads/profiles/*
+!/uploads/profiles/.htaccess
+
+*.log
+Thumbs.db
+.DS_Store

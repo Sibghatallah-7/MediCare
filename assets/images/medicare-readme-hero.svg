@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" role="img" aria-labelledby="title description">
+  <title id="title">MediCare dashboard illustration</title>
+  <desc id="description">A blue pharmacy dashboard preview with sales summaries, a revenue chart, and an inventory list.</desc>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f6ff"/>
+      <stop offset="1" stop-color="#e6eefb"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#315db5"/>
+      <stop offset=".54" stop-color="#527bc4"/>
+      <stop offset="1" stop-color="#8ba9dc"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7197d9"/>
+      <stop offset="1" stop-color="#315db5"/>
+    </linearGradient>
+    <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7096dc" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#7096dc" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="20" stdDeviation="22" flood-color="#294779" flood-opacity=".2"/>
+    </filter>
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="760" rx="34" fill="url(#backdrop)"/>
+  <circle cx="128" cy="126" r="115" fill="#9bb7e8" opacity=".22" filter="url(#softBlur)"/>
+  <circle cx="1326" cy="654" r="145" fill="#9fb4e8" opacity=".22" filter="url(#softBlur)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="68" y="52" width="1304" height="656" rx="28" fill="url(#frame)"/>
+    <rect x="80" y="64" width="1280" height="632" rx="21" fill="#f7f9fe"/>
+    <path d="M101 64h1238a21 21 0 0 1 21 21v44H80V85a21 21 0 0 1 21-21Z" fill="#fff"/>
+    <path d="M80 129h1280" stroke="#e5ebf5"/>
+
+    <rect x="101" y="83" width="34" height="34" rx="11" fill="url(#brand)"/>
+    <path d="M109 100h6l3-6 5 13 3-7h5" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/>
+    <text x="146" y="98" fill="#243858" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">MediCare</text>
+    <text x="146" y="113" fill="#8290a8" font-family="Arial, Helvetica, sans-serif" font-size="9">PHARMACY MANAGEMENT</text>
+    <circle cx="1286" cy="100" r="15" fill="#edf2fc"/>
+    <path d="M1280 100h12m-6-6v12" stroke="#5578b8" stroke-linecap="round" stroke-width="2"/>
+    <text x="1310" y="104" fill="#52627d" font-family="Arial, Helvetica, sans-serif" font-size="10">Workspace</text>
+
+    <rect x="80" y="129" width="205" height="567" fill="#f0f4fc"/>
+    <rect x="99" y="155" width="165" height="36" rx="10" fill="#dfe8fa"/>
+    <rect x="111" y="166" width="13" height="13" rx="4" fill="#557cc1"/>
+    <path d="M114 172.5h7m-3.5-3.5v7" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="135" y="178" fill="#315590" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Dashboard</text>
+    <g fill="#7d8ba3" font-family="Arial, Helvetica, sans-serif" font-size="10">
+      <circle cx="117" cy="215" r="5" fill="#a5b1c5"/>
+      <text x="135" y="219">Medicines</text>
+      <circle cx="117" cy="252" r="5" fill="#a5b1c5"/>
+      <text x="135" y="256">Inventory</text>
+      <circle cx="117" cy="289" r="5" fill="#a5b1c5"/>
+      <text x="135" y="293">Purchases</text>
+      <circle cx="117" cy="326" r="5" fill="#a5b1c5"/>
+      <text x="135" y="330">Point of Sale</text>
+      <circle cx="117" cy="363" r="5" fill="#a5b1c5"/>
+      <text x="135" y="367">Patients</text>
+      <circle cx="117" cy="400" r="5" fill="#a5b1c5"/>
+      <text x="135" y="404">Reports</text>
+    </g>
+    <rect x="99" y="648" width="165" height="1" fill="#dfe5ef"/>
+    <circle cx="117" cy="672" r="10" fill="#dce6f8"/>
+    <path d="M113 672h8m-4-4v8" stroke="#5279bb" stroke-linecap="round" stroke-width="1.5"/>
+    <text x="135" y="676" fill="#7d8ba3" font-family="Arial, Helvetica, sans-serif" font-size="9">Staff workspace</text>
+
+    <text x="316" y="174" fill="#293d5d" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Good morning</text>
+    <text x="316" y="196" fill="#8290a8" font-family="Arial, Helvetica, sans-serif" font-size="11">Here is your pharmacy overview for today.</text>
+    <rect x="1196" y="155" width="137" height="32" rx="9" fill="#fff" stroke="#e5ebf5"/>
+    <circle cx="1213" cy="171" r="4" fill="#53a786"/>
+    <text x="1224" y="175" fill="#687994" font-family="Arial, Helvetica, sans-serif" font-size="9">All systems ready</text>
+
+    <g font-family="Arial, Helvetica, sans-serif">
+      <rect x="316" y="218" width="242" height="105" rx="14" fill="#fff" stroke="#e7edf6"/>
+      <rect x="334" y="236" width="34" height="34" rx="10" fill="#e9effb"/>
+      <path d="M344 246h14v14h-14zM347 243v3m8-3v3m-8 17v-3m8 3v-3m-14-8h3m17 0h-3" fill="none" stroke="#5278bb" stroke-linecap="round" stroke-width="1.5"/>
+      <text x="380" y="248" fill="#8995a8" font-size="9">Active medicines</text>
+      <text x="380" y="270" fill="#293d5d" font-size="21" font-weight="700">248</text>
+      <text x="334" y="303" fill="#5a9a7c" font-size="9">Catalog up to date</text>
+
+      <rect x="574" y="218" width="242" height="105" rx="14" fill="#fff" stroke="#e7edf6"/>
+      <rect x="592" y="236" width="34" height="34" rx="10" fill="#e9effb"/>
+      <path d="M600 251h18m-15-5h12m-9 10h6" stroke="#5278bb" stroke-linecap="round" stroke-width="1.6"/>
+      <text x="638" y="248" fill="#8995a8" font-size="9">Today's sales</text>
+      <text x="638" y="270" fill="#293d5d" font-size="21" font-weight="700">PKR 84,250</text>
+      <text x="592" y="303" fill="#5a9a7c" font-size="9">Transactions recorded</text>
+
+      <rect x="832" y="218" width="242" height="105" rx="14" fill="#fff" stroke="#e7edf6"/>
+      <rect x="850" y="236" width="34" height="34" rx="10" fill="#e9effb"/>
+      <circle cx="867" cy="253" r="8" fill="none" stroke="#5278bb" stroke-width="1.5"/>
+      <path d="M867 248v5l4 2" fill="none" stroke="#5278bb" stroke-linecap="round" stroke-width="1.5"/>
+      <text x="896" y="248" fill="#8995a8" font-size="9">Inventory batches</text>
+      <text x="896" y="270" fill="#293d5d" font-size="21" font-weight="700">612</text>
+      <text x="850" y="303" fill="#71829b" font-size="9">Across active medicines</text>
+
+      <rect x="1090" y="218" width="242" height="105" rx="14" fill="#fff" stroke="#e7edf6"/>
+      <rect x="1108" y="236" width="34" height="34" rx="10" fill="#fff3df"/>
+      <path d="M1125 244l8 15h-16z" fill="none" stroke="#c58a38" stroke-linejoin="round" stroke-width="1.5"/>
+      <path d="M1125 249v4m0 3h.01" stroke="#c58a38" stroke-linecap="round" stroke-width="1.5"/>
+      <text x="1154" y="248" fill="#8995a8" font-size="9">Stock alerts</text>
+      <text x="1154" y="270" fill="#293d5d" font-size="21" font-weight="700">07</text>
+      <text x="1108" y="303" fill="#b17b35" font-size="9">Review items needing attention</text>
+    </g>
+
+    <rect x="316" y="342" width="642" height="324" rx="15" fill="#fff" stroke="#e7edf6"/>
+    <text x="338" y="372" fill="#293d5d" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Revenue overview</text>
+    <text x="338" y="390" fill="#8995a8" font-family="Arial, Helvetica, sans-serif" font-size="9">Sales performance over the last 7 days</text>
+    <rect x="863" y="357" width="72" height="25" rx="7" fill="#f1f5fc"/>
+    <text x="878" y="373" fill="#657895" font-family="Arial, Helvetica, sans-serif" font-size="9">This week</text>
+    <g stroke="#edf1f7" stroke-width="1">
+      <path d="M354 432h568M354 478h568M354 524h568M354 570h568M354 616h568"/>
+    </g>
+    <g fill="#9aa6b8" font-family="Arial, Helvetica, sans-serif" font-size="8">
+      <text x="338" y="435">100k</text>
+      <text x="342" y="481">75k</text>
+      <text x="342" y="527">50k</text>
+      <text x="342" y="573">25k</text>
+      <text x="350" y="640">Mon</text>
+      <text x="438" y="640">Tue</text>
+      <text x="527" y="640">Wed</text>
+      <text x="616" y="640">Thu</text>
+      <text x="704" y="640">Fri</text>
+      <text x="792" y="640">Sat</text>
+      <text x="883" y="640">Sun</text>
+    </g>
+    <path d="M366 568 C407 560 422 538 455 545 S503 522 542 529 S590 487 632 505 S680 475 720 485 S765 458 806 473 S861 430 910 446 L910 616 L366 616Z" fill="url(#chartFill)"/>
+    <path d="M366 568 C407 560 422 538 455 545 S503 522 542 529 S590 487 632 505 S680 475 720 485 S765 458 806 473 S861 430 910 446" fill="none" stroke="#527bc4" stroke-linecap="round" stroke-width="3"/>
+    <g fill="#fff" stroke="#527bc4" stroke-width="2">
+      <circle cx="455" cy="545" r="4"/>
+      <circle cx="542" cy="529" r="4"/>
+      <circle cx="632" cy="505" r="4"/>
+      <circle cx="720" cy="485" r="4"/>
+      <circle cx="806" cy="473" r="4"/>
+      <circle cx="910" cy="446" r="4"/>
+    </g>
+
+    <rect x="976" y="342" width="356" height="324" rx="15" fill="#fff" stroke="#e7edf6"/>
+    <text x="998" y="372" fill="#293d5d" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Inventory attention</text>
+    <text x="998" y="390" fill="#8995a8" font-family="Arial, Helvetica, sans-serif" font-size="9">Items to review soon</text>
+    <rect x="998" y="411" width="312" height="57" rx="10" fill="#fff9ed"/>
+    <circle cx="1018" cy="439" r="11" fill="#ffedce"/>
+    <path d="M1018 433l5 10h-10z" fill="none" stroke="#c38a3e" stroke-linejoin="round" stroke-width="1.3"/>
+    <text x="1038" y="434" fill="#465772" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">Low stock</text>
+    <text x="1038" y="450" fill="#8793a7" font-family="Arial, Helvetica, sans-serif" font-size="8">3 medicines below reorder level</text>
+    <text x="1284" y="442" fill="#b17b35" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="end">Review</text>
+
+    <rect x="998" y="480" width="312" height="57" rx="10" fill="#f2f6ff"/>
+    <circle cx="1018" cy="508" r="11" fill="#e1eaff"/>
+    <path d="M1018 502v6l4 2" fill="none" stroke="#557ab9" stroke-linecap="round" stroke-width="1.4"/>
+    <text x="1038" y="503" fill="#465772" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">Upcoming expiry</text>
+    <text x="1038" y="519" fill="#8793a7" font-family="Arial, Helvetica, sans-serif" font-size="8">4 batches expiring soon</text>
+    <text x="1284" y="511" fill="#557ab9" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="end">View</text>
+
+    <text x="998" y="570" fill="#293d5d" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">Recent activity</text>
+    <circle cx="1007" cy="594" r="4" fill="#7197d9"/>
+    <text x="1020" y="597" fill="#687994" font-family="Arial, Helvetica, sans-serif" font-size="8">Sale completed</text>
+    <text x="1299" y="597" fill="#9aa5b7" font-family="Arial, Helvetica, sans-serif" font-size="8" text-anchor="end">Just now</text>
+    <circle cx="1007" cy="619" r="4" fill="#72b395"/>
+    <text x="1020" y="622" fill="#687994" font-family="Arial, Helvetica, sans-serif" font-size="8">Stock received</text>
+    <text x="1299" y="622" fill="#9aa5b7" font-family="Arial, Helvetica, sans-serif" font-size="8" text-anchor="end">Today</text>
+  </g>
+</svg>
