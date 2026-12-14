@@ -13,9 +13,11 @@
 
 ## Overview
 
-MediCare brings day-to-day pharmacy operations into one web application. Authorized staff can manage medicines and batches, receive stock, process sales, maintain patient and prescription records, and review operational reports.
+MediCare brings day-to-day pharmacy operations into one web application. Authorized staff can manage medicines and batches, receive stock, process sales, maintain patient records, and review operational reports.
 
 The application is intended for pharmacy administration workflows. It does **not** diagnose conditions or recommend treatment.
+
+> **Prescription module:** Prescription screens and downloads are currently disabled. Existing database records and stored files are retained unchanged.
 
 ## Features
 
@@ -26,7 +28,7 @@ The application is intended for pharmacy administration workflows. It does **not
 - **Purchasing and suppliers:** supplier records, purchases, receiving, and batch-level stock entry.
 - **Point of sale:** searchable medicine selection, cart, payment recording, invoices, and printable receipts.
 - **Sales and refunds:** sales history and cancellation/refund workflows that restore stock to the sold batch.
-- **Patients and prescriptions:** patient records and pharmacist-managed prescription records.
+- **Patient records:** maintain patient details and review relevant purchase history with authorized access.
 - **Reports and notifications:** sales, inventory, expiry, and low-stock views with actionable alerts.
 - **Administration and traceability:** pharmacy settings, account profiles, and audit logs.
 - **Responsive interface:** desktop and mobile layouts, with an optional Glassy Dashboard V2 theme.
@@ -62,8 +64,9 @@ No PHP framework or Node.js runtime is required.
 
 2. Start **Apache** and **MySQL** from the XAMPP Control Panel.
 3. For a fresh local database, open phpMyAdmin at `http://localhost/phpmyadmin`, select **Import**, and import [`database/medicare_pharmacy_db.sql`](database/medicare_pharmacy_db.sql). The script creates `medicare_pharmacy_db`; it does not drop an existing database.
-4. Configure the database connection. [`config/database.php`](config/database.php) reads `DB_HOST`, `DB_NAME`, `DB_USER`, and `DB_PASS` environment variables. Its default values are intended for a local XAMPP setup (`127.0.0.1`, `medicare_pharmacy_db`, `root`, and an empty password). Use environment variables or a private server-side configuration for any non-local environment.
-5. Open `http://localhost/MediCare/` and select **Login**.
+4. Import [`database/report_system_migration.sql`](database/report_system_migration.sql) after the main schema to create the generated-reports table.
+5. Configure the database connection. [`config/database.php`](config/database.php) reads `DB_HOST`, `DB_NAME`, `DB_USER`, and `DB_PASS` environment variables. Its default values are intended for a local XAMPP setup (`127.0.0.1`, `medicare_pharmacy_db`, `root`, and an empty password). Use environment variables or a private server-side configuration for any non-local environment.
+6. Open `http://localhost/MediCare/` and select **Login**.
 
 If you keep a different project folder name, use that folder name in the local URL. For an existing database, back it up and follow [`docs/SETUP.md`](docs/SETUP.md) and the applicable migration scripts in `database/` rather than re-importing the full schema.
 
@@ -104,7 +107,7 @@ inventory/        Batch inventory and stock movement screens
 medicines/        Medicine catalog and stock management
 notifications/    Low-stock and expiry notifications
 patients/         Patient records
-prescriptions/    Prescription management and protected downloads
+prescriptions/    Disabled legacy routes; existing records/files are retained
 purchases/        Supplier purchases and stock receiving
 reports/          Sales and inventory reports
 sales/            POS, invoices, history, and refund workflows
@@ -119,7 +122,7 @@ uploads/          Protected upload location (do not commit user files)
 - Protected operations use role checks and CSRF tokens; database queries use PDO prepared statements.
 - Sale processing uses a database transaction and locks eligible batches before deducting stock.
 - Expired batches are excluded from sale selection; eligible batches are selected using FEFO.
-- Prescription uploads and patient records may contain sensitive information. Use synthetic data for demos, never commit real patient or prescription data, and secure the server-side upload directory.
+- Patient records and retained prescription files may contain sensitive information. Use synthetic data for demos, never commit real patient or prescription data, and secure the server-side upload directory.
 - Never publish production credentials. The repository's `.gitignore` excludes environment files and uploaded files; check `git status` before every commit.
 
 ## Team Workflow
@@ -138,12 +141,14 @@ git checkout -b feature/short-description
 
 ## Documentation
 
-- [Setup guide](docs/SETUP.md)
-- [Database guide](docs/DATABASE.md)
-- [User manual](docs/USER_MANUAL.md)
-- [Software requirements specification](docs/SRS.md)
-- [Use cases](docs/USE_CASES.md)
-- [Test plan](docs/TEST_PLAN.md)
+| Guide | What it covers |
+|---|---|
+| [Installation and setup](docs/SETUP.md) | XAMPP setup, database import, configuration, first login, and troubleshooting |
+| [Database guide](docs/DATABASE.md) | Tables, relationships, stock rules, imports, and safe migrations |
+| [User manual](docs/USER_MANUAL.md) | Step-by-step workflows for medicines, purchases, POS, reports, and administration |
+| [Software requirements specification](docs/SRS.md) | System scope, actors, functional requirements, and quality requirements |
+| [Implemented use cases](docs/USE_CASES.md) | Typical user goals, prerequisites, flows, and exceptions |
+| [Test plan](docs/TEST_PLAN.md) | Test setup, automated checks, and manual regression scenarios |
 
 ---
 

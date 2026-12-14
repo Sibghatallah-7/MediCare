@@ -1,0 +1,475 @@
+html[data-theme="glassy-v2"]{
+    --liquid-text:#263858;
+    --liquid-muted:#627392;
+    --liquid-border:rgba(255,255,255,.72);
+    --liquid-surface:rgba(245,248,255,.62);
+    --liquid-surface-strong:rgba(250,252,255,.82);
+    --liquid-highlight:rgba(255,255,255,.82);
+    --liquid-shadow:0 18px 48px rgba(38,54,102,.14),inset 0 1px 0 rgba(255,255,255,.7);
+    --liquid-blur:16px;
+    --liquid-radius:20px;
+    color-scheme:light;
+}
+
+html[data-theme="glassy-v2"] body{
+    color:var(--liquid-text);
+    background:
+        radial-gradient(ellipse at 9% 9%,rgba(104,151,255,.38),transparent 34%),
+        radial-gradient(ellipse at 88% 16%,rgba(157,133,255,.28),transparent 31%),
+        radial-gradient(ellipse at 78% 88%,rgba(86,190,204,.2),transparent 35%),
+        linear-gradient(135deg,#dce8ff 0%,#e8eaff 48%,#e2f2f4 100%);
+    background-attachment:fixed;
+}
+
+html[data-theme="glassy-v2"] .sidebar,
+html[data-theme="glassy-v2"] .topbar,
+html[data-theme="glassy-v2"] .panel:not(.cart-panel),
+html[data-theme="glassy-v2"] .stat-card,
+html[data-theme="glassy-v2"] .card,
+html[data-theme="glassy-v2"] .invoice-box,
+html[data-theme="glassy-v2"] .login-card,
+html[data-theme="glassy-v2"] .cart-panel,
+html[data-theme="glassy-v2"] .liquid-glass,
+html[data-theme="glassy-v2"] .liquid-glass-card,
+html[data-theme="glassy-v2"] .liquid-glass-panel{
+    color:var(--liquid-text);
+    background:var(--liquid-surface);
+    border:1px solid var(--liquid-border);
+    border-radius:var(--liquid-radius);
+    box-shadow:var(--liquid-shadow);
+    -webkit-backdrop-filter:blur(var(--liquid-blur)) saturate(155%);
+    backdrop-filter:blur(var(--liquid-blur)) saturate(155%);
+    transition:background-color .22s ease,border-color .22s ease,box-shadow .22s ease,color .22s ease;
+}
+
+html[data-theme="glassy-v2"] .sidebar{
+    background:rgba(238,244,255,.68);
+    border-right-color:rgba(255,255,255,.78);
+    border-radius:0;
+    isolation:isolate;
+}
+
+html[data-theme="glassy-v2"] .topbar{
+    background:rgba(239,245,255,.65);
+    border-bottom-color:rgba(255,255,255,.76);
+    border-radius:0;
+    box-shadow:0 10px 32px rgba(40,57,104,.09);
+    isolation:isolate;
+}
+
+html[data-theme="glassy-v2"] .panel:not(.cart-panel),
+html[data-theme="glassy-v2"] .stat-card,
+html[data-theme="glassy-v2"] .card,
+html[data-theme="glassy-v2"] .invoice-box,
+html[data-theme="glassy-v2"] .login-card,
+html[data-theme="glassy-v2"] .liquid-glass,
+html[data-theme="glassy-v2"] .liquid-glass-card,
+html[data-theme="glassy-v2"] .liquid-glass-panel,
+html[data-theme="glassy-v2"] .liquid-glass-modal{
+    position:relative;
+    isolation:isolate;
+}
+
+html[data-theme="glassy-v2"] .panel:not(.cart-panel),
+html[data-theme="glassy-v2"] .stat-card,
+html[data-theme="glassy-v2"] .card,
+html[data-theme="glassy-v2"] .invoice-box,
+html[data-theme="glassy-v2"] .login-card,
+html[data-theme="glassy-v2"] .liquid-glass,
+html[data-theme="glassy-v2"] .liquid-glass-card,
+html[data-theme="glassy-v2"] .liquid-glass-panel,
+html[data-theme="glassy-v2"] .liquid-glass-modal{
+    background:linear-gradient(145deg,rgba(255,255,255,.77),rgba(239,244,255,.55));
+}
+
+html[data-theme="glassy-v2"] .sidebar::before,
+html[data-theme="glassy-v2"] .topbar::before,
+html[data-theme="glassy-v2"] .panel:not(.cart-panel)::before,
+html[data-theme="glassy-v2"] .cart-panel::before,
+html[data-theme="glassy-v2"] .stat-card::before,
+html[data-theme="glassy-v2"] .card::before,
+html[data-theme="glassy-v2"] .invoice-box::before,
+html[data-theme="glassy-v2"] .login-card::before,
+html[data-theme="glassy-v2"] .liquid-glass::before,
+html[data-theme="glassy-v2"] .liquid-glass-card::before,
+html[data-theme="glassy-v2"] .liquid-glass-panel::before,
+html[data-theme="glassy-v2"] .liquid-glass-modal::before{
+    content:"";
+    position:absolute;
+    z-index:-1;
+    inset:0;
+    border-radius:inherit;
+    background:linear-gradient(135deg,rgba(255,255,255,.28),transparent 48%,rgba(255,255,255,.06));
+    pointer-events:none;
+}
+
+html[data-theme="glassy-v2"] .stat-card:hover,
+html[data-theme="glassy-v2"] .panel:hover{
+    border-color:rgba(255,255,255,.9);
+    box-shadow:0 22px 54px rgba(38,54,102,.17),inset 0 1px 0 var(--liquid-highlight);
+}
+
+html[data-theme="glassy-v2"] .brand,
+html[data-theme="glassy-v2"] .topbar-title strong,
+html[data-theme="glassy-v2"] .user-identity strong,
+html[data-theme="glassy-v2"] .page-heading h1,
+html[data-theme="glassy-v2"] .panel-heading h5,
+html[data-theme="glassy-v2"] .stat-card strong,
+html[data-theme="glassy-v2"] .table td strong,
+html[data-theme="glassy-v2"] .cart-panel h5,
+html[data-theme="glassy-v2"] .modal-header h5,
+html[data-theme="glassy-v2"] .account-card h2{
+    color:#203454;
+}
+
+html[data-theme="glassy-v2"] .sidebar-nav a{color:#536786}
+html[data-theme="glassy-v2"] .sidebar-nav a:hover{
+    color:#244f9f;
+    background:rgba(255,255,255,.62);
+}
+html[data-theme="glassy-v2"] .sidebar-nav a.active{
+    color:#244f9f;
+    background:linear-gradient(110deg,rgba(105,147,238,.25),rgba(255,255,255,.62));
+    box-shadow:inset 3px 0 0 #4977cf,0 6px 18px rgba(60,92,155,.1);
+}
+html[data-theme="glassy-v2"] .brand,
+html[data-theme="glassy-v2"] .account-meta-row,
+html[data-theme="glassy-v2"] .account-activity li{
+    border-color:rgba(255,255,255,.65);
+}
+html[data-theme="glassy-v2"] .role-chip{
+    color:#315ca6;
+    background:rgba(118,157,231,.19);
+    border-color:rgba(255,255,255,.65);
+}
+html[data-theme="glassy-v2"] .topbar-notification,
+html[data-theme="glassy-v2"] .theme-toggle{
+    color:#395477;
+    background:rgba(255,255,255,.48);
+    border-color:rgba(255,255,255,.78);
+    box-shadow:0 6px 18px rgba(39,59,103,.09),inset 0 1px 0 rgba(255,255,255,.75);
+}
+html[data-theme="glassy-v2"] .topbar-notification:hover,
+html[data-theme="glassy-v2"] .theme-toggle:hover,
+html[data-theme="glassy-v2"] .theme-toggle[aria-pressed="true"]{
+    color:#244f9f;
+    background:rgba(255,255,255,.78);
+    border-color:rgba(255,255,255,.95);
+}
+html[data-theme="glassy-v2"] .avatar{
+    border:1px solid rgba(255,255,255,.8);
+    box-shadow:0 6px 16px rgba(39,59,103,.1);
+}
+
+html[data-theme="glassy-v2"] .table{
+    --bs-table-bg:transparent;
+    --bs-table-color:var(--liquid-text);
+    --bs-table-hover-bg:rgba(255,255,255,.48);
+    --bs-table-hover-color:#203454;
+    --bs-table-border-color:rgba(112,137,181,.18);
+}
+html[data-theme="glassy-v2"] .table th{
+    color:#526786;
+    background:rgba(230,237,251,.48);
+    border-color:rgba(112,137,181,.2);
+}
+html[data-theme="glassy-v2"] .table td{
+    color:#3e5272;
+    border-color:rgba(112,137,181,.15);
+}
+html[data-theme="glassy-v2"] .table tbody tr:hover{background:rgba(255,255,255,.42)}
+html[data-theme="glassy-v2"] .table-responsive{
+    border:1px solid rgba(255,255,255,.5);
+    border-radius:14px;
+}
+
+html[data-theme="glassy-v2"] .form-label{color:#425876}
+html[data-theme="glassy-v2"] .form-control,
+html[data-theme="glassy-v2"] .form-select,
+html[data-theme="glassy-v2"] textarea.form-control,
+html[data-theme="glassy-v2"] .liquid-glass-input{
+    color:#283d5d;
+    background-color:rgba(250,252,255,.61);
+    border-color:rgba(113,140,183,.29);
+    box-shadow:inset 0 1px 2px rgba(51,72,111,.04);
+}
+html[data-theme="glassy-v2"] .form-control::placeholder{color:#7889a3}
+html[data-theme="glassy-v2"] .form-control:focus,
+html[data-theme="glassy-v2"] .form-select:focus,
+html[data-theme="glassy-v2"] .liquid-glass-input:focus{
+    color:#203454;
+    background-color:rgba(255,255,255,.88);
+    border-color:rgba(75,117,199,.62);
+    box-shadow:0 0 0 3px rgba(75,117,199,.16),inset 0 1px 2px rgba(51,72,111,.04);
+}
+html[data-theme="glassy-v2"] .form-control:disabled,
+html[data-theme="glassy-v2"] .form-select:disabled{
+    color:#72819a;
+    background-color:rgba(227,234,246,.7);
+}
+html[data-theme="glassy-v2"] .input-group-text{
+    color:#617493;
+    background:rgba(231,238,251,.67);
+    border-color:rgba(113,140,183,.26);
+}
+
+html[data-theme="glassy-v2"] .btn:not(.btn-primary):not(.btn-danger):not(.btn-success):not(.btn-warning):not(.btn-outline-primary):not(.btn-outline-danger):not(.btn-outline-success):not(.btn-outline-warning):not(.btn-outline-info){
+    color:#405878;
+    background:rgba(255,255,255,.48);
+    border-color:rgba(255,255,255,.78);
+    box-shadow:0 5px 14px rgba(39,59,103,.07),inset 0 1px 0 rgba(255,255,255,.65);
+}
+html[data-theme="glassy-v2"] .liquid-glass-button{
+    position:relative;
+    isolation:isolate;
+    color:#405878;
+    background:rgba(255,255,255,.48);
+    border:1px solid rgba(255,255,255,.78);
+    box-shadow:0 5px 14px rgba(39,59,103,.07),inset 0 1px 0 rgba(255,255,255,.65);
+}
+html[data-theme="glassy-v2"] .liquid-glass-button::before{
+    content:"";
+    position:absolute;
+    z-index:-1;
+    inset:0;
+    border-radius:inherit;
+    background:linear-gradient(135deg,rgba(255,255,255,.3),transparent 62%);
+    pointer-events:none;
+}
+html[data-theme="glassy-v2"] .btn:not(:disabled):hover{
+    filter:brightness(1.04);
+    box-shadow:0 8px 20px rgba(39,59,103,.13),inset 0 1px 0 rgba(255,255,255,.8);
+}
+html[data-theme="glassy-v2"] .btn:focus-visible,
+html[data-theme="glassy-v2"] a:focus-visible,
+html[data-theme="glassy-v2"] input:focus-visible,
+html[data-theme="glassy-v2"] select:focus-visible,
+html[data-theme="glassy-v2"] textarea:focus-visible{
+    outline:3px solid rgba(61,112,208,.72);
+    outline-offset:2px;
+}
+html[data-theme="glassy-v2"] .btn:disabled{opacity:.55;filter:saturate(.6)}
+html[data-theme="glassy-v2"] .btn-primary{
+    color:#fff;
+    background:linear-gradient(135deg,#486fc2,#554dc1);
+    border-color:rgba(255,255,255,.55);
+    box-shadow:0 8px 20px rgba(62,82,168,.25),inset 0 1px 0 rgba(255,255,255,.26);
+}
+html[data-theme="glassy-v2"] .btn-primary:hover,
+html[data-theme="glassy-v2"] .btn-primary:focus{
+    color:#fff;
+    background:linear-gradient(135deg,#3b61b1,#4941ad);
+}
+html[data-theme="glassy-v2"] .btn-danger{
+    box-shadow:0 6px 16px rgba(166,54,69,.17),inset 0 1px 0 rgba(255,255,255,.18);
+}
+
+html[data-theme="glassy-v2"] .modal-content,
+html[data-theme="glassy-v2"] .dropdown-menu,
+html[data-theme="glassy-v2"] .liquid-glass-modal{
+    color:var(--liquid-text);
+    background:rgba(245,248,255,.88);
+    border:1px solid rgba(255,255,255,.86);
+    border-radius:18px;
+    box-shadow:0 28px 75px rgba(30,46,87,.24),inset 0 1px 0 rgba(255,255,255,.7);
+    -webkit-backdrop-filter:blur(20px) saturate(155%);
+    backdrop-filter:blur(20px) saturate(155%);
+}
+html[data-theme="glassy-v2"] .modal-header,
+html[data-theme="glassy-v2"] .modal-footer{border-color:rgba(112,137,181,.19)}
+html[data-theme="glassy-v2"] .dropdown-item{color:#354d70}
+html[data-theme="glassy-v2"] .dropdown-item:hover,
+html[data-theme="glassy-v2"] .dropdown-item:focus{
+    color:#244f9f;
+    background:rgba(111,151,226,.14);
+}
+html[data-theme="glassy-v2"] .modal-backdrop.show{opacity:.38}
+html[data-theme="glassy-v2"] .alert-row{border-color:rgba(112,137,181,.19)}
+html[data-theme="glassy-v2"] .notification-renew-context{
+    background:rgba(228,237,253,.67);
+    border-color:rgba(113,145,203,.25);
+}
+html[data-theme="glassy-v2"] .notification-arrow,
+html[data-theme="glassy-v2"] .medicine-option:hover{
+    background:rgba(255,255,255,.58);
+}
+html[data-theme="glassy-v2"] .status.completed,
+html[data-theme="glassy-v2"] .status.received,
+html[data-theme="glassy-v2"] .status.verified{background:rgba(64,174,119,.18);color:#12663d}
+html[data-theme="glassy-v2"] .status.cancelled,
+html[data-theme="glassy-v2"] .status.refunded,
+html[data-theme="glassy-v2"] .status.rejected{background:rgba(226,91,99,.16);color:#9e303b}
+html[data-theme="glassy-v2"] .status.pending{background:rgba(232,177,70,.22);color:#80570c}
+html[data-theme="glassy-v2"] .page-link{
+    color:#315ca6;
+    background:rgba(255,255,255,.48);
+    border-color:rgba(255,255,255,.7);
+}
+html[data-theme="glassy-v2"] .page-item.active .page-link{
+    color:#fff;
+    background:#486fc2;
+    border-color:#486fc2;
+}
+
+html[data-theme="glassy-v2"] .chart-container,
+html[data-theme="glassy-v2"] .revenue-chart-container{
+    background:rgba(255,255,255,.22);
+    border-radius:14px;
+}
+html[data-theme="glassy-v2"] .login-page{
+    background:
+        radial-gradient(ellipse at 14% 12%,rgba(104,151,255,.42),transparent 35%),
+        radial-gradient(ellipse at 86% 20%,rgba(157,133,255,.3),transparent 32%),
+        radial-gradient(ellipse at 78% 88%,rgba(86,190,204,.24),transparent 35%),
+        linear-gradient(135deg,#dce8ff,#e8eaff 48%,#e2f2f4);
+    background-attachment:fixed;
+}
+
+html[data-theme="glassy-v2"][data-color-mode="dark"]{
+    --primary:#a8c2ff;
+    --primary-dark:#8cabf2;
+    --primary-soft:rgba(95,137,221,.18);
+    --text:#d5dfed;
+    --navy:#e5edfc;
+    --liquid-text:#e5edfc;
+    --liquid-muted:#a8b8d1;
+    --muted:var(--liquid-muted);
+    --liquid-border:rgba(190,207,239,.17);
+    --liquid-surface:rgba(24,37,62,.68);
+    --liquid-surface-strong:rgba(26,41,68,.86);
+    --liquid-highlight:rgba(207,222,247,.08);
+    --liquid-shadow:0 18px 48px rgba(0,0,0,.26),inset 0 1px 0 rgba(207,222,247,.08);
+    color-scheme:dark;
+}
+html[data-theme="glassy-v2"][data-color-mode="dark"] body{
+    color:var(--liquid-text);
+    background:
+        radial-gradient(ellipse at 9% 9%,rgba(55,91,157,.32),transparent 34%),
+        radial-gradient(ellipse at 88% 16%,rgba(91,67,151,.24),transparent 31%),
+        radial-gradient(ellipse at 78% 88%,rgba(39,119,128,.18),transparent 35%),
+        linear-gradient(135deg,#101827,#171a31 52%,#102128);
+}
+html[data-theme="glassy-v2"][data-color-mode="dark"] .sidebar,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .topbar,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .panel,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .stat-card,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .card,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .invoice-box,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .login-card,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .cart-panel,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .modal-content,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .dropdown-menu{
+    color:var(--liquid-text);
+    background:linear-gradient(145deg,rgba(29,44,72,.84),rgba(20,33,56,.74));
+    border-color:var(--liquid-border);
+    box-shadow:var(--liquid-shadow);
+}
+html[data-theme="glassy-v2"][data-color-mode="dark"] .brand,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .topbar-title strong,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .user-identity strong,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .page-heading h1,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .panel-heading h5,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .stat-card strong,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .table td,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .form-label{color:var(--liquid-text)}
+html[data-theme="glassy-v2"][data-color-mode="dark"] .table th{
+    color:#c0cee3;
+    background:rgba(151,174,212,.08);
+}
+html[data-theme="glassy-v2"][data-color-mode="dark"] .form-control,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .form-select,
+html[data-theme="glassy-v2"][data-color-mode="dark"] .input-group-text{
+    color:#e4ecfa;
+    background-color:rgba(12,22,39,.72);
+    border-color:rgba(173,194,228,.22);
+}
+html[data-theme="glassy-v2"][data-color-mode="dark"] .form-control::placeholder{color:#a1b1ca}
+html[data-theme="glassy-v2"][data-color-mode="dark"] .dropdown-item{color:#dbe6f7}
+html[data-theme="glassy-v2"][data-color-mode="dark"] .dropdown-item:hover{background:rgba(135,164,218,.15)}
+
+@media(max-width:576px){
+    html[data-theme="glassy-v2"]{--liquid-blur:12px;--liquid-radius:16px}
+}
+
+@media(prefers-reduced-transparency:reduce){
+    html[data-theme="glassy-v2"]{
+        --liquid-surface:rgba(245,248,255,.94);
+        --liquid-surface-strong:rgba(250,252,255,.98);
+        --liquid-border:rgba(80,101,139,.24);
+    }
+    html[data-theme="glassy-v2"] .sidebar,
+    html[data-theme="glassy-v2"] .topbar,
+    html[data-theme="glassy-v2"] .panel,
+    html[data-theme="glassy-v2"] .stat-card,
+    html[data-theme="glassy-v2"] .card,
+    html[data-theme="glassy-v2"] .invoice-box,
+    html[data-theme="glassy-v2"] .login-card,
+    html[data-theme="glassy-v2"] .cart-panel,
+    html[data-theme="glassy-v2"] .modal-content,
+    html[data-theme="glassy-v2"] .dropdown-menu{backdrop-filter:none;-webkit-backdrop-filter:none}
+    html[data-theme="glassy-v2"] .sidebar,
+    html[data-theme="glassy-v2"] .topbar,
+    html[data-theme="glassy-v2"] .panel,
+    html[data-theme="glassy-v2"] .stat-card,
+    html[data-theme="glassy-v2"] .card,
+    html[data-theme="glassy-v2"] .invoice-box,
+    html[data-theme="glassy-v2"] .login-card,
+    html[data-theme="glassy-v2"] .cart-panel,
+    html[data-theme="glassy-v2"] .modal-content,
+    html[data-theme="glassy-v2"] .dropdown-menu{background:var(--liquid-surface-strong)}
+    html[data-theme="glassy-v2"][data-color-mode="dark"]{
+        --liquid-surface:rgba(24,37,62,.97);
+        --liquid-surface-strong:rgba(26,41,68,.99);
+        --liquid-border:rgba(190,207,239,.25);
+    }
+}
+
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+    html[data-theme="glassy-v2"] .sidebar,
+    html[data-theme="glassy-v2"] .topbar,
+    html[data-theme="glassy-v2"] .panel,
+    html[data-theme="glassy-v2"] .stat-card,
+    html[data-theme="glassy-v2"] .card,
+    html[data-theme="glassy-v2"] .invoice-box,
+    html[data-theme="glassy-v2"] .login-card,
+    html[data-theme="glassy-v2"] .cart-panel,
+    html[data-theme="glassy-v2"] .modal-content,
+    html[data-theme="glassy-v2"] .dropdown-menu{background:rgba(245,248,255,.96)}
+}
+
+@media(forced-colors:active){
+    html[data-theme="glassy-v2"] .sidebar,
+    html[data-theme="glassy-v2"] .topbar,
+    html[data-theme="glassy-v2"] .panel,
+    html[data-theme="glassy-v2"] .stat-card,
+    html[data-theme="glassy-v2"] .card,
+    html[data-theme="glassy-v2"] .invoice-box,
+    html[data-theme="glassy-v2"] .login-card,
+    html[data-theme="glassy-v2"] .cart-panel,
+    html[data-theme="glassy-v2"] .modal-content,
+    html[data-theme="glassy-v2"] .dropdown-menu{
+        color:CanvasText;
+        background:Canvas;
+        border:1px solid CanvasText;
+        box-shadow:none;
+        -webkit-backdrop-filter:none;
+        backdrop-filter:none;
+        forced-color-adjust:auto;
+    }
+    html[data-theme="glassy-v2"] .btn:focus-visible,
+    html[data-theme="glassy-v2"] a:focus-visible{
+        outline:2px solid Highlight;
+    }
+}
+
+@media print{
+    html[data-theme="glassy-v2"] body,
+    html[data-theme="glassy-v2"] .invoice-box{
+        color:#000;
+        background:#fff;
+        border:0;
+        box-shadow:none;
+        -webkit-backdrop-filter:none;
+        backdrop-filter:none;
+    }
+}
