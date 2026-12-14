@@ -8,6 +8,9 @@
 !/uploads/profiles/
 /uploads/profiles/*
 !/uploads/profiles/.htaccess
+!/uploads/prescriptions/
+/uploads/prescriptions/*
+!/uploads/prescriptions/.htaccess
 
 *.log
 Thumbs.db
